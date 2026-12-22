@@ -128,6 +128,5 @@ vercel --prod
 **David Morah Nzubechukwu**  
 - **Role:** Network Systems & Cybersecurity Engineer  
 - **Location:** Lagos, Nigeria  
-- **Email:** [nzubechukwudavid@gmail.com](mailto:nzubechukwudavid@gmail.com)  
 - **Certifications in Progress:** Cisco CCNA (200-301)  
 - **Core Skills:** Cisco IOS Configuration, IPv4/IPv6 Subnetting, OSPF, VLANs/802.1Q, Wireshark Protocol Analysis, Linux Sysadmin (Debian/Ubuntu), PE Malware Static Analysis, CompTIA A+ Diagnostics.
